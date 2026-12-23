@@ -19,6 +19,12 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous" onload="renderMathInElement(document.body, {delimiters: [{left: '\\[', right: '\\]', display: true}, {left: '\\(', right: '\\)', display: false}]});"></script>
+  <style>
+    .briefing-dates { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 1rem; }
+    .briefing-dates th, .briefing-dates td { padding: 12px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    .briefing-dates th:first-child, .briefing-dates td:first-child { width: 36%; padding-left: 0; }
+    .briefing-dates th:last-child, .briefing-dates td:last-child { padding-right: 0; }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -74,7 +80,29 @@
         </div>
       </div>
     </section>
-    <section class="section alt">
+    <section class="section alt" id="key-dates" aria-labelledby="key-dates-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="key-dates-title">Key dates for Robocon HK 2027</h2>
+        </div>
+        <p class="section-lead"><strong>Next contestant briefing: <time datetime="2027-02-20">20 February 2027</time>.</strong> Please refer to the organiser's announcements for the time and venue.</p>
+        <table class="briefing-dates" aria-label="Robocon HK 2027 dates announced at the first contestant briefing">
+          <thead><tr><th scope="col">Date</th><th scope="col">Milestone</th></tr></thead>
+          <tbody>
+            <tr><td><time datetime="2026-12-19">19 December 2026</time></td><td>Robotics and Physical AI technical workshop</td></tr>
+            <tr><td><time datetime="2026-12-31">31 December 2026</time></td><td>Registration form submission deadline</td></tr>
+            <tr><td><strong><time datetime="2027-02-20">20 February 2027</time></strong></td><td><strong>2nd Contestant Briefing</strong></td></tr>
+            <tr><td><time datetime="2027-05-08">8 May 2027</time></td><td>3rd Contestant Briefing</td></tr>
+            <tr><td><time datetime="2027-05-12">12</time>&ndash;<time datetime="2027-05-29">29 May 2027</time></td><td>Test room <em>(tentative)</em></td></tr>
+            <tr><td><time datetime="2027-06-10">10</time>&ndash;<time datetime="2027-06-18">18 June 2027</time></td><td>Test run <em>(tentative)</em></td></tr>
+            <tr><td><time datetime="2027-06-19">19 June 2027</time></td><td>Rehearsal day</td></tr>
+            <tr><td><time datetime="2027-06-20">20 June 2027</time></td><td>Contest day</td></tr>
+          </tbody>
+        </table>
+        <p class="source">Schedule presented at the first contestant briefing on 5 December 2026. Test room and test run dates are tentative; subsequent changes are subject to the organiser's announcements. <a href="../news/robocon-hk-first-contestant-briefing-2026.html">Read the briefing news and view the original schedule</a>.</p>
+      </div>
+    </section>
+    <section class="section">
       <div class="container">
         <div class="section-head">
           <h2 class="section-title">The 2027 game</h2>
